@@ -1388,7 +1388,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8966657413080192690, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_Name
-      value: Dalek
+      value: Dalek T1
       objectReference: {fileID: 0}
     - target: {fileID: 8966657413080192690, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_Layer
