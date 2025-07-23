@@ -13,7 +13,7 @@ OcclusionCullingSettings:
 --- !u!104 &2
 RenderSettings:
   m_ObjectHideFlags: 0
-  serializedVersion: 9
+  serializedVersion: 10
   m_Fog: 0
   m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   m_FogMode: 3
@@ -42,8 +42,8 @@ RenderSettings:
 --- !u!157 &3
 LightmapSettings:
   m_ObjectHideFlags: 0
-  serializedVersion: 12
-  m_GIWorkflowMode: 1
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
   m_GISettings:
     serializedVersion: 2
     m_BounceScale: 1
@@ -66,9 +66,6 @@ LightmapSettings:
     m_LightmapParameters: {fileID: 0}
     m_LightmapsBakeMode: 1
     m_TextureCompression: 1
-    m_FinalGather: 0
-    m_FinalGatherFiltering: 1
-    m_FinalGatherRayCount: 256
     m_ReflectionCompression: 2
     m_MixedBakeMode: 2
     m_BakeBackend: 1
@@ -217,7 +214,7 @@ Transform:
   m_GameObject: {fileID: 373303195}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.693267, y: -2.620309, z: -0.074132815}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -259,6 +256,9 @@ SpriteRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -288,7 +288,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 19.2, y: 10.8}
+  m_Size: {x: 76.8, y: 43.2}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -304,7 +304,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 10}
-  m_LocalScale: {x: 2, y: 2, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -415,7 +415,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 6.54545
+  orthographic size: 13.0909
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -474,8 +474,8 @@ Transform:
   m_GameObject: {fileID: 536794490}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 9.693267, y: 2.620309, z: 0.074132815}
-  m_LocalScale: {x: -1, y: 1, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: -2, y: 2, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 373303196}
@@ -497,6 +497,9 @@ SpriteRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -540,6 +543,7 @@ PolygonCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 536794490}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -563,7 +567,8 @@ PolygonCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -627,7 +632,7 @@ PolygonCollider2D:
   m_UseDelaunayMesh: 0
 --- !u!50 &536794494
 Rigidbody2D:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -638,8 +643,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDrag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -681,14 +686,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_ComponentVersion: 1
+  m_ComponentVersion: 2
   m_LightType: 4
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.5
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 1
   m_LightVolumeIntensity: 1
-  m_LightVolumeIntensityEnabled: 0
+  m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 00000000
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
@@ -698,8 +703,10 @@ MonoBehaviour:
   m_NormalMapDistance: 3
   m_NormalMapQuality: 2
   m_UseNormalMap: 0
-  m_ShadowIntensityEnabled: 0
+  m_ShadowsEnabled: 0
   m_ShadowIntensity: 0.75
+  m_ShadowSoftness: 0
+  m_ShadowSoftnessFalloffIntensity: 0.5
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
@@ -826,11 +833,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.01
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -5.31
+      value: -10
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1073,11 +1080,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.93
+      value: -8.66
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.55
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1189,11 +1196,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.28
+      value: 8.66
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.68
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1317,11 +1324,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.2
+      value: -8.66
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.38
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1463,11 +1470,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.03
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.09
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1683,6 +1690,9 @@ SpriteRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1727,8 +1737,8 @@ Transform:
   m_GameObject: {fileID: 2094746714}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 9.693267, y: 2.620309, z: 0.074132815}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 373303196}
@@ -1741,6 +1751,7 @@ PolygonCollider2D:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2094746714}
   m_Enabled: 1
+  serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -1764,7 +1775,8 @@ PolygonCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_UsedByComposite: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
@@ -1828,7 +1840,7 @@ PolygonCollider2D:
   m_UseDelaunayMesh: 0
 --- !u!50 &2094746719
 Rigidbody2D:
-  serializedVersion: 4
+  serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1839,8 +1851,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDrag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -1875,11 +1887,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.68
+      value: 8.66
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.94
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 2111250353977993532, guid: bf28e19c0f4f747bf91274504ba3020b, type: 3}
       propertyPath: m_LocalPosition.z
