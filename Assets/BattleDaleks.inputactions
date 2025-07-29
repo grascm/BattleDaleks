@@ -2,6 +2,34 @@
     "name": "BattleDaleks",
     "maps": [
         {
+            "name": "Startup",
+            "id": "f33b5c58-0111-4cf3-ba3e-bb55c5ab76f0",
+            "actions": [
+                {
+                    "name": "JoinGame",
+                    "type": "Button",
+                    "id": "043c0bd4-b78c-48d4-8046-eb652c1800ad",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "6be9cd02-0b75-464a-bedf-ca5f4a63985d",
+                    "path": "<HID::USB gamepad           >/button3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "JoinGame",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
             "name": "Dalek",
             "id": "41869bcb-b3c9-46aa-a95b-a44a81f74865",
             "actions": [
