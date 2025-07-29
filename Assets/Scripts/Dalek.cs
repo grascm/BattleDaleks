@@ -13,6 +13,9 @@ public class Dalek : MonoBehaviour
     [SerializeField]
     private float rotateSpeed;
 
+    [SerializeField]
+    private SpriteRenderer coloredBodyRenderer;
+
     private float _moveFraction;
     private float _rotateFraction;
     
@@ -47,5 +50,10 @@ public class Dalek : MonoBehaviour
     public void SetRotationFraction(float fraction)
     {
         _rotateFraction = fraction;
+    }
+
+    public void SetColor(Color dalekColor)
+    {
+        coloredBodyRenderer.color = dalekColor;
     }
 }

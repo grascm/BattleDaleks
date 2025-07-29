@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: d461add8734d4f84999e327f70e4a9dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7561655848320563117
+    second: dalek_color_0
+  - first:
+      213: -8551544297551163264
+    second: dalek_color_1
+  - first:
+      213: -7346964110818872740
+    second: dalek_color_2
+  - first:
+      213: -2370205112241277928
+    second: dalek_color_3
+  - first:
+      213: 6217869263506905305
+    second: dalek_color_4
+  - first:
+      213: 4556765096068222004
+    second: dalek_color_5
+  - first:
+      213: -7243840020185522866
+    second: dalek_color_6
+  - first:
+      213: -1717827033291693274
+    second: dalek_color_7
+  - first:
+      213: 2537586449792405497
+    second: dalek_color_8
+  - first:
+      213: 2289929991612981367
+    second: dalek_color_9
+  - first:
+      213: -2852767754407160631
+    second: dalek_color_10
+  - first:
+      213: -1200497528377692572
+    second: dalek_color_11
+  - first:
+      213: -8804174950969733884
+    second: dalek_color_12
+  - first:
+      213: 4462557959106153919
+    second: dalek_color_13
+  - first:
+      213: -2214890595707010405
+    second: dalek_color_14
+  - first:
+      213: -8849738987700926943
+    second: dalek_color_15
+  - first:
+      213: -7103054733756053186
+    second: dalek_color_16
+  - first:
+      213: -8698947141887360237
+    second: dalek_color_17
+  - first:
+      213: -6809219178586682423
+    second: dalek_color_18
+  - first:
+      213: -525809091541738800
+    second: dalek_color_19
+  - first:
+      213: -288916962456305080
+    second: dalek_color_20
+  - first:
+      213: 9040085742639774184
+    second: dalek_color_21
+  - first:
+      213: 5125217130125168628
+    second: dalek_color_22
+  - first:
+      213: 5364476401267676651
+    second: dalek_color_23
+  - first:
+      213: 1457580286400817228
+    second: dalek_color_24
+  - first:
+      213: -5437408201934571873
+    second: dalek_color_25
+  - first:
+      213: 2236701111725677633
+    second: dalek_color_26
+  - first:
+      213: -4449250849297531656
+    second: dalek_color_27
+  - first:
+      213: -5781951896419582417
+    second: dalek_color_28
+  - first:
+      213: -748701195951373905
+    second: dalek_color_29
+  - first:
+      213: -5503852113560112204
+    second: dalek_color_30
+  - first:
+      213: -5587026314583104355
+    second: dalek_color_31
+  - first:
+      213: 3275502259511768375
+    second: dalek_color_32
+  - first:
+      213: 254407580941106992
+    second: dalek_color_33
+  - first:
+      213: 1541827654765843456
+    second: dalek_color_34
+  - first:
+      213: 6336322632082216794
+    second: dalek_color_35
+  - first:
+      213: -623244331107533683
+    second: dalek_color_36
+  - first:
+      213: 4023682161224406414
+    second: dalek_color_37
+  - first:
+      213: -8856052470050744016
+    second: dalek_color_38
+  - first:
+      213: 2462869267319952856
+    second: dalek_color_39
+  - first:
+      213: 6873978980754546897
+    second: dalek_color_40
+  - first:
+      213: 7578119352112295472
+    second: dalek_color_41
+  - first:
+      213: -3668145697846480913
+    second: dalek_color_42
+  - first:
+      213: -6897989715050398867
+    second: dalek_color_43
+  - first:
+      213: 6492913991239730674
+    second: dalek_color_44
+  - first:
+      213: -392151885746099881
+    second: dalek_color_45
+  - first:
+      213: -4270606207409442273
+    second: dalek_color_46
+  - first:
+      213: -6654811284458544953
+    second: dalek_color_47
+  - first:
+      213: 3184907139652023019
+    second: dalek_color_48
+  - first:
+      213: 6509282115643859705
+    second: dalek_color_49
+  - first:
+      213: -7664370284997381286
+    second: dalek_color_50
+  - first:
+      213: -288683813930065873
+    second: dalek_color_51
+  - first:
+      213: -6977586911132595698
+    second: dalek_color_52
+  - first:
+      213: 3944270113647794227
+    second: dalek_color_53
+  - first:
+      213: 4685478278931179777
+    second: dalek_color_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dalek_color_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 287
+        width: 63
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7f6e04ee560f860800000000000000
+      internalID: 7561655848320563117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 286
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0801277f4cfc25980800000000000000
+      internalID: -8551544297551163264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_2
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 271
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52f81d21175a0a90800000000000000
+      internalID: -7346964110818872740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_3
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 295
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8143b0022075b1fd0800000000000000
+      internalID: -2370205112241277928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_4
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 303
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d81627c62f4a4650800000000000000
+      internalID: 6217869263506905305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_5
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 303
+        width: 53
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c8b0c46b1ec3f30800000000000000
+      internalID: 4556765096068222004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_6
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 271
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d551391e5b87b90800000000000000
+      internalID: -7243840020185522866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_7
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 295
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623e5172a6d0928e0800000000000000
+      internalID: -1717827033291693274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_8
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 286
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff88be6e61573320800000000000000
+      internalID: 2537586449792405497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 276
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770ea9ed13777cf10800000000000000
+      internalID: 2289929991612981367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_10
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 240
+        width: 61
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c45fdb87dee868d0800000000000000
+      internalID: -2852767754407160631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_11
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 253
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e2053cbd9f65fe0800000000000000
+      internalID: -1200497528377692572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_12
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 276
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d8e03578941d580800000000000000
+      internalID: -8804174950969733884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_13
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 157
+        width: 18
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd4d16f1d03eed30800000000000000
+      internalID: 4462557959106153919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_14
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 239
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92c78afcb02341e0800000000000000
+      internalID: -2214890595707010405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_15
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 247
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126492357496f2580800000000000000
+      internalID: -8849738987700926943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 129
+        width: 149
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39405e6a51ec6d90800000000000000
+      internalID: -7103054733756053186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_17
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 247
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31387e7d9a1274780800000000000000
+      internalID: -8698947141887360237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_18
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 219
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb409edb3bc081a0800000000000000
+      internalID: -6809219178586682423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_19
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 157
+        width: 18
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dadbf6ca63f3b8f0800000000000000
+      internalID: -525809091541738800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_20
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 152
+        width: 18
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842053bad8f8dfbf0800000000000000
+      internalID: -288916962456305080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_21
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 219
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9fd152616d47d70800000000000000
+      internalID: 9040085742639774184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_22
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 180
+        width: 12
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff8bd543dd602740800000000000000
+      internalID: 5125217130125168628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_23
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 113
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5968f5dd2727a40800000000000000
+      internalID: 5364476401267676651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_24
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 148
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4868824c8d5a3410800000000000000
+      internalID: 1457580286400817228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_25
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 129
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96f4e88c027a84b0800000000000000
+      internalID: -5437408201934571873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_26
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 129
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c51218fcb5a0f10800000000000000
+      internalID: 2236701111725677633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_27
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 148
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcf30bfce51142c0800000000000000
+      internalID: -4449250849297531656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_28
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 113
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eb381626162cfa0800000000000000
+      internalID: -5781951896419582417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_29
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 152
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa18864aa341c95f0800000000000000
+      internalID: -748701195951373905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_30
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 90
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b377f2d9a36e93b0800000000000000
+      internalID: -5503852113560112204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 97
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94a3801b25e672b0800000000000000
+      internalID: -5587026314583104355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_32
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 116
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735303f53fbe47d20800000000000000
+      internalID: 3275502259511768375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_33
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 106
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f3922d856d78300800000000000000
+      internalID: 254407580941106992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_34
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 102
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0041133451ca56510800000000000000
+      internalID: 1541827654765843456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_35
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 98
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a575783dcd32fe750800000000000000
+      internalID: 6336322632082216794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_36
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 98
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c3f0c359ac957f0800000000000000
+      internalID: -623244331107533683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_37
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 102
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e855bd47b9df6d730800000000000000
+      internalID: 4023682161224406414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_38
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 105
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039976a233bf81580800000000000000
+      internalID: -8856052470050744016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_39
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 97
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d515debc8edd2220800000000000000
+      internalID: 2462869267319952856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_40
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 116
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0606d8677456f50800000000000000
+      internalID: 6873978980754546897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_41
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 90
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03eaa207663ea2960800000000000000
+      internalID: 7578119352112295472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_42
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 73
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefab772ce0281dc0800000000000000
+      internalID: -3668145697846480913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_43
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 74
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b7f1ab6ea6540a0800000000000000
+      internalID: -6897989715050398867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_44
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 97
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f50205cfd67b1a50800000000000000
+      internalID: 6492913991239730674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_45
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 75
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759aa1800fbce8af0800000000000000
+      internalID: -392151885746099881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_46
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 97
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1238cfe742cbb4c0800000000000000
+      internalID: -4270606207409442273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_47
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 84
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0669e356c55a3a0800000000000000
+      internalID: -6654811284458544953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_48
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 74
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2709d4b20133c20800000000000000
+      internalID: 3184907139652023019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_49
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 80
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f261c5b89d955a50800000000000000
+      internalID: 6509282115643859705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_50
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 61
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53fba755dfa2a590800000000000000
+      internalID: -7664370284997381286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_51
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 69
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f202b4ac9936efbf0800000000000000
+      internalID: -288683813930065873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_52
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 69
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ac6845ca1aa2f90800000000000000
+      internalID: -6977586911132595698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_53
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 73
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3389a2e45ccdcb630800000000000000
+      internalID: 3944270113647794227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dalek_color_54
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 61
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10960828ba9260140800000000000000
+      internalID: 4685478278931179777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dalek_color_0: 7561655848320563117
+      dalek_color_1: -8551544297551163264
+      dalek_color_10: -2852767754407160631
+      dalek_color_11: -1200497528377692572
+      dalek_color_12: -8804174950969733884
+      dalek_color_13: 4462557959106153919
+      dalek_color_14: -2214890595707010405
+      dalek_color_15: -8849738987700926943
+      dalek_color_16: -7103054733756053186
+      dalek_color_17: -8698947141887360237
+      dalek_color_18: -6809219178586682423
+      dalek_color_19: -525809091541738800
+      dalek_color_2: -7346964110818872740
+      dalek_color_20: -288916962456305080
+      dalek_color_21: 9040085742639774184
+      dalek_color_22: 5125217130125168628
+      dalek_color_23: 5364476401267676651
+      dalek_color_24: 1457580286400817228
+      dalek_color_25: -5437408201934571873
+      dalek_color_26: 2236701111725677633
+      dalek_color_27: -4449250849297531656
+      dalek_color_28: -5781951896419582417
+      dalek_color_29: -748701195951373905
+      dalek_color_3: -2370205112241277928
+      dalek_color_30: -5503852113560112204
+      dalek_color_31: -5587026314583104355
+      dalek_color_32: 3275502259511768375
+      dalek_color_33: 254407580941106992
+      dalek_color_34: 1541827654765843456
+      dalek_color_35: 6336322632082216794
+      dalek_color_36: -623244331107533683
+      dalek_color_37: 4023682161224406414
+      dalek_color_38: -8856052470050744016
+      dalek_color_39: 2462869267319952856
+      dalek_color_4: 6217869263506905305
+      dalek_color_40: 6873978980754546897
+      dalek_color_41: 7578119352112295472
+      dalek_color_42: -3668145697846480913
+      dalek_color_43: -6897989715050398867
+      dalek_color_44: 6492913991239730674
+      dalek_color_45: -392151885746099881
+      dalek_color_46: -4270606207409442273
+      dalek_color_47: -6654811284458544953
+      dalek_color_48: 3184907139652023019
+      dalek_color_49: 6509282115643859705
+      dalek_color_5: 4556765096068222004
+      dalek_color_50: -7664370284997381286
+      dalek_color_51: -288683813930065873
+      dalek_color_52: -6977586911132595698
+      dalek_color_53: 3944270113647794227
+      dalek_color_54: 4685478278931179777
+      dalek_color_6: -7243840020185522866
+      dalek_color_7: -1717827033291693274
+      dalek_color_8: 2537586449792405497
+      dalek_color_9: 2289929991612981367
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

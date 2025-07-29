@@ -29,4 +29,9 @@ public class Weapon : MonoBehaviour
         _currentRay.StopEmitting();
         _currentRay = null;
     }
+
+    public void SetMyTeamLayer(int myLayer)
+    {
+        layerMask = ~(1 << myLayer);
+    }
 }
