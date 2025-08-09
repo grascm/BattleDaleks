@@ -25,7 +25,7 @@ public class PlayerManager : MonoBehaviour
     private void SetupPlayers()
     {
         Vector3 dalekPosition = new Vector3(0.0f, 10.0f, 0.0f);
-        Quaternion dalekRotation = Quaternion.Euler(0.0f, 0.0f, -180.0f);
+        Quaternion dalekRotation = Quaternion.Euler(0.0f, 0.0f, 0.0f);
         Quaternion playerStep = Quaternion.Euler(0.0f, 0.0f, -360.0f / GameParams.PlayersCount);
 
         for (int i = 0; i < GameParams.PlayerInputs.Count; i++)
@@ -45,7 +45,6 @@ public class PlayerManager : MonoBehaviour
             inputProcessor.dalek = dalek;
 
             dalek.SetColor(GameParams.PlayerColors[i]);
-
         }
     }
 

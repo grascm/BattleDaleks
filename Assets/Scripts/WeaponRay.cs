@@ -67,7 +67,7 @@ public class WeaponRay : MonoBehaviour
 
                 var terrainToDamage = hit.collider.gameObject.GetComponentInParent<DestructableTerrain>();
                 if (terrainToDamage != null)
-                    terrainToDamage.Damage(hit.point, lineRenderer.endWidth/2);
+                    terrainToDamage.Damage(hit.point, lineRenderer.endWidth/2, _dps * Time.deltaTime);
             }
         }
         

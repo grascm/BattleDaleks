@@ -1,25 +1,24 @@
+using System;
 using System.Collections.Generic;
 using System.Threading;
-using Unity.Jobs;
 using UnityEngine;
-using UnityEngine.Profiling;
 
-struct DamagePoint
+class QuadColliders
 {
-    public Vector2 Pos;
-    public int Radius;
-
-    public DamagePoint(Vector2 pos, int radius)
-    {
-        Pos = pos;
-        Radius = radius;
-    }
+    public List<BoxCollider2D> Colliders = new List<BoxCollider2D>();
+    public float AccumulatedDamage = 0;
 }
 
 public class DestructableTerrain : MonoBehaviour
 {
     [SerializeField] 
     private SpriteRenderer spriteRenderer;
+
+    [SerializeField]
+    private int quadSize;
+
+    [SerializeField]
+    private int durability;
 
     private Sprite _sprite;
     private Texture2D _texture;
@@ -29,54 +28,67 @@ public class DestructableTerrain : MonoBehaviour
     private int _terrainWidth;
     private int _terrainHeight;
     private bool[,] _hasTerrain;
-    private BoxCollider2D[,] _colliders;
-    private int _actualQuadSize;
+    private QuadColliders[,] _colliders;
+    private int _wQuads, _hQuads;
 
     private Thread _thread;
 
-    private readonly List<DamagePoint> _damagePoints = new();
-
-    public void Damage(Vector2 pos, float radius)
+    public void Damage(Vector2 pos, float radius, float value)
     {
         int pixelRadius = (int)(radius * spriteRenderer.sprite.pixelsPerUnit);
         Vector2 texturePos = (Vector2)transform.InverseTransformPoint(pos) - _textureOrigin;
         Vector2 texturePixels = texturePos * spriteRenderer.sprite.pixelsPerUnit;
-        _damagePoints.Add(new DamagePoint(texturePixels, pixelRadius));
+
+        Vector2 minPos = new Vector2(texturePixels.x - pixelRadius, texturePixels.y - pixelRadius);
+        Vector2 maxPos = new Vector2(texturePixels.x + pixelRadius, texturePixels.y + pixelRadius);
+
+        for (int x = (int)minPos.x/quadSize;
+                     x <= Math.Ceiling(maxPos.x/quadSize);
+                     x++)
+        {
+            for (int y = (int)minPos.y / quadSize;
+                     y <= Math.Ceiling(maxPos.y / quadSize);
+                    y++)
+            {
+                if (x < 0 || x >= _wQuads || y < 0 || y >= _hQuads) continue;
+                if (_colliders[x, y] == null) continue;
+
+                _colliders[x, y].AccumulatedDamage += value;
+            }
+        }
     }
 
     public void FixedUpdate()
     {
-        if (_damagePoints.Count > 0)
+        bool textureChanged = false;
+        for (int i = 0; i < _wQuads; i++)
         {
-            Profiler.BeginSample("Sample All");
-            foreach (var damagePoint in _damagePoints)
+            for (int j = 0; j < _hQuads; j++)
             {
-                for (int x = (int)damagePoint.Pos.x - damagePoint.Radius;
-                     x < damagePoint.Pos.x + damagePoint.Radius;
-                     x++)
+                if (_colliders[i, j] != null && _colliders[i, j].AccumulatedDamage >= durability)
                 {
-                    for (int y = (int)damagePoint.Pos.y - damagePoint.Radius;
-                         y < damagePoint.Pos.y + damagePoint.Radius;
-                         y++)
+                    for (int x = i * quadSize; x < (i+1) * quadSize; x++)
                     {
-                        if (x < 0 || x >= _terrainWidth || y < 0 || y >= _terrainHeight) continue;
-                        Profiler.BeginSample("Sample In");
-                        if ((damagePoint.Pos - new Vector2(x, y)).magnitude < damagePoint.Radius)
+                        for (int y = j * quadSize; y < (j+1) * quadSize; y++)
                         {
+                            if (x >= _terrainWidth || y >= _terrainHeight) continue;
+
                             _texture.SetPixel(x, y, new Color(0, 0, 0, 0));
                             _hasTerrain[x, y] = false;
-                            if (_colliders[x, y] != null)
-                                _colliders[x, y].enabled = false;
+                            textureChanged = true;
                         }
-                        Profiler.EndSample();
                     }
+
+                    foreach (var col in _colliders[i, j].Colliders)
+                    {
+                        col.enabled = false;
+                    }
+                    _colliders[i, j] = null;
                 }
             }
-            Profiler.EndSample();
-            _texture.Apply();
-            RebuildQuads();
-            _damagePoints.Clear();
         }
+
+        if (textureChanged) _texture.Apply();
     }
 
     private void Reset()
@@ -102,7 +114,6 @@ public class DestructableTerrain : MonoBehaviour
 
         _terrainWidth = _texture.width;
         _terrainHeight = _texture.height;
-        _colliders = new BoxCollider2D[_terrainWidth, _terrainHeight];
         _hasTerrain = new bool[_terrainWidth, _terrainHeight];
 
         var size = 1.0f / spriteRenderer.sprite.pixelsPerUnit;
@@ -112,49 +123,38 @@ public class DestructableTerrain : MonoBehaviour
             {
                 var pixel = _texture.GetPixel(x, y);
                 _hasTerrain[x, y] = pixel.a > 0.8;
-                if (_hasTerrain[x, y])
-                {
-                    var collider = _childForColliders.AddComponent<BoxCollider2D>();
-                    collider.size = new Vector2(size, size);
-                    collider.offset = _textureOrigin + new Vector2(size * (x + 0.5f), size * (y + 0.5f));
-                    collider.enabled = false;
-                    _colliders[x, y] = collider;
-                }
             }
         }
 
-        int quadSize = 1;
-        while (quadSize < _terrainWidth && quadSize < _terrainHeight)
-        {
-            quadSize *= 2;
-        }
-        SetupQuads(quadSize/2);
+        SetupQuads();
     }
 
-    private void SetupQuads(int quadSize)
+    private void SetupQuads()
     {
-        var wQuads = _terrainWidth / quadSize;
+        _wQuads = _terrainWidth / quadSize;
         if (_terrainWidth % quadSize != 0)
         {
-            wQuads++;
+            _wQuads++;
         }
 
-        var hQuads = _terrainHeight / quadSize;
+        _hQuads = _terrainHeight / quadSize;
         if (_terrainHeight % quadSize != 0)
         {
-            hQuads++;
+            _hQuads++;
         }
 
-        for (int i = 0; i < wQuads; i++)
+        _colliders = new QuadColliders[_wQuads, _hQuads];
+        for (int i = 0; i < _wQuads; i++)
         {
-            for (int j = 0; j < hQuads; j++)
+            for (int j = 0; j < _hQuads; j++)
             {
-                BuildQuads(i, j, quadSize);
+                _colliders[i, j] = new QuadColliders();
+                BuildQuads(i, j, quadSize, _colliders[i, j]);
             }
         }
     }
 
-    private void BuildQuads(int x, int y, int quadSize)
+    private void BuildQuads(int x, int y, int quadSize, QuadColliders colliders)
     {
         var colliderWidth = quadSize;
         var totalWidth = (x + 1) * quadSize;
@@ -186,42 +186,37 @@ public class DestructableTerrain : MonoBehaviour
             if (hasSpace && hasTerrain) break;
         }
 
-        var currentCollider = _colliders[x * quadSize, y * quadSize];
         if (!hasTerrain)
         {
-            if (currentCollider != null)
-                currentCollider.enabled = false;
             return;
         }
 
         if (hasSpace)
         {
-            if (currentCollider != null)
-                currentCollider.enabled = false;
-            BuildQuads(x*2, y*2, quadSize/2);
+            BuildQuads(x*2, y*2, quadSize/2, colliders);
             if (colliderWidth > quadSize/2)
-                BuildQuads(x*2+1, y*2, quadSize/2);
+                BuildQuads(x*2+1, y*2, quadSize/2, colliders);
             if (colliderHeight > quadSize/2)
-                BuildQuads(x*2, y*2+1, quadSize/2);
+                BuildQuads(x*2, y*2+1, quadSize/2, colliders);
             if (colliderWidth > quadSize/2 && colliderHeight > quadSize/2)
-                BuildQuads(x*2+1, y*2+1, quadSize/2);
+                BuildQuads(x*2+1, y*2+1, quadSize/2, colliders);
             return;
         }
 
-        if (_actualQuadSize < quadSize) _actualQuadSize = quadSize;
+        var currentCollider = _childForColliders.AddComponent<BoxCollider2D>();
+        colliders.Colliders.Add(currentCollider);
 
         var colliderWorldWidth = colliderWidth / spriteRenderer.sprite.pixelsPerUnit;
         var colliderWorldHeight = colliderHeight / spriteRenderer.sprite.pixelsPerUnit;
 
-
-        currentCollider.enabled = true;
         var quadWorldSize = quadSize / spriteRenderer.sprite.pixelsPerUnit;
         currentCollider.size = new Vector2(colliderWorldWidth , colliderWorldHeight);
         currentCollider.offset = _textureOrigin + new Vector2(quadWorldSize * x + colliderWorldWidth * 0.5f, quadWorldSize * y + colliderWorldHeight * 0.5f);
+        currentCollider.enabled = true;
     }
 
     private void RebuildQuads()
     {
-        SetupQuads(_actualQuadSize);
+        SetupQuads();
     }
 }
