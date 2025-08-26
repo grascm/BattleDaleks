@@ -11,22 +11,19 @@ public class PlayerManager : MonoBehaviour
     [SerializeField] private GameObject dalekControllerPrefab;
     [SerializeField] private GameObject dalekPrefab;
     [SerializeField, LayerSelector] private List<int> teamLayers;
+    [SerializeField] private bool spawnForward;
 
     private void Awake()
     {
         Assert.IsTrue(teamLayers.Count >= GameParams.PlayersCount);
-    }
-
-    private void Start()
-    {
         SetupPlayers();
     }
 
     private void SetupPlayers()
     {
         Vector3 dalekPosition = new Vector3(0.0f, 10.0f, 0.0f);
-        Quaternion dalekRotation = Quaternion.Euler(0.0f, 0.0f, 0.0f);
-        Quaternion playerStep = Quaternion.Euler(0.0f, 0.0f, -360.0f / GameParams.PlayersCount);
+        Quaternion dalekRotation =  Quaternion.Euler(0.0f, 0.0f, (spawnForward ? 180.0f : 0.0f));
+        Quaternion playerStep = Quaternion.Euler(0.0f, 0.0f, -60.0f);
 
         for (int i = 0; i < GameParams.PlayerInputs.Count; i++)
         {
