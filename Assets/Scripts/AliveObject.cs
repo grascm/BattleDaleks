@@ -5,12 +5,20 @@ using UnityEngine;
 public class AliveObject : MonoBehaviour
 {
     [SerializeField]
-    private float healthPoints;
+    private float maxHealthPoints;
+
+    public float MaxHealthPoints { get { return maxHealthPoints; } }
+    public float CurrentHealthPoints { get; private set; }
+
+    public void Start()
+    {
+        CurrentHealthPoints = maxHealthPoints;
+    }
 
     public void Damage(float val)
     {
-        healthPoints -= val;
-        if (healthPoints < 0.0f)
+        CurrentHealthPoints -= val;
+        if (CurrentHealthPoints <= 0.0f)
         {
             Destroy(gameObject);
         }
