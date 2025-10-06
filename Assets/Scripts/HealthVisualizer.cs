@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 using static UnityEditor.Experimental.GraphView.GraphView;
@@ -23,6 +24,9 @@ public class HealthVisualizer : MonoBehaviour
 
     private void Update()
     {
+        int alivePlayers = 0;
+        AliveObject lastAlive = null;
+
         for (var i = 0; i < _players.Length; i++)
         {
             if (_players[i] == null)
@@ -30,6 +34,9 @@ public class HealthVisualizer : MonoBehaviour
                 hpBarPoses[i].position = new Vector3(0.0f, 15.0f, 0.0f);
                 continue;
             }
+
+            alivePlayers++;
+            lastAlive = _players[i];
 
             var currentHealth = _players[i].CurrentHealthPoints / _players[i].MaxHealthPoints;
             hpBars[i].fillAmount = currentHealth;
@@ -41,6 +48,13 @@ public class HealthVisualizer : MonoBehaviour
             {
                 hpBarPoses[i].position = new Vector3(0.0f, 15.0f, 0.0f);
             }
+        }
+
+        if (alivePlayers == 1)
+        {
+            Dalek dalek = lastAlive.GetComponent<Dalek>();
+            GameParams.LastWinner = dalek.PlayerIndex;
+            SceneManager.LoadScene("GameEndScene");
         }
     }
 }

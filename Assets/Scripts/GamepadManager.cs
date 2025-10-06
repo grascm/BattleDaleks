@@ -49,7 +49,7 @@ public class GamepadManager : MonoBehaviour
 
     private void OnJoinGameRequested(InputAction.CallbackContext ctx)
     {
-        if (GameParams.PlayerInputs.Contains(ctx.control.device)) return;
+        // if (GameParams.PlayerInputs.Contains(ctx.control.device)) return;
 
         GameParams.PlayerInputs.Add(ctx.control.device);
         joinAction.action.Disable();
@@ -60,6 +60,7 @@ public class GamepadManager : MonoBehaviour
     {
         if (dropdown.value == 0) return;
         GameParams.PlayerColors.Add(dropdown.options[dropdown.value].color);
+        GameParams.PlayerColorNames.Add(dropdown.options[dropdown.value].text);
 
         if (GameParams.PlayerColors.Count < GameParams.PlayersCount)
         {
@@ -77,7 +78,7 @@ public class GamepadManager : MonoBehaviour
 
         dropdown.gameObject.SetActive(false);
         nextGamepadPrompt.gameObject.SetActive(true);
-        arrow.localRotation = Quaternion.Euler(new Vector3(0, 0, -(360.0f / GameParams.PlayersCount) * GameParams.PlayerInputs.Count));
+        arrow.localRotation = Quaternion.Euler(new Vector3(0, 0, -60.0f * GameParams.PlayerInputs.Count));
     }
 
     private void ShowColorPrompt()

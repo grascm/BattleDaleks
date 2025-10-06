@@ -18,7 +18,10 @@ public class Dalek : MonoBehaviour
 
     private float _moveFraction;
     private float _rotateFraction;
-    
+
+    public int PlayerIndex { get; set; }
+
+
     private void FixedUpdate()
     {
         body.linearDamping = _moveFraction == 0.0f ? Mathf.Lerp(body.linearDamping, 5, Time.fixedDeltaTime * 3) : 0.1f;

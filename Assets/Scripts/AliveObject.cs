@@ -23,4 +23,14 @@ public class AliveObject : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+
+    public void Heal(float val)
+    {
+        CurrentHealthPoints += val;
+        if (CurrentHealthPoints > MaxHealthPoints)
+        {
+            CurrentHealthPoints = MaxHealthPoints;
+        }
+    }
 }

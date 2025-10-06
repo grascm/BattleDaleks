@@ -28,6 +28,8 @@ class GameParams
     public static readonly string ColorPrompt = "Выберите цвет контроллера";
 
     public static int PlayersCount = MaxPlayersCount;
+    public static int LastWinner = -1;
     public static List<InputDevice> PlayerInputs = new List<InputDevice>();
     public static List<Color> PlayerColors = new List<Color>();
+    public static List<string> PlayerColorNames = new List<string>();
 };

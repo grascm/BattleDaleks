@@ -42,6 +42,7 @@ public class PlayerManager : MonoBehaviour
             inputProcessor.dalek = dalek;
 
             dalek.SetColor(GameParams.PlayerColors[i]);
+            dalek.PlayerIndex = i;
         }
     }
 

@@ -35,12 +35,12 @@ public class DestructableTerrain : MonoBehaviour
 
     public void Damage(Vector2 pos, float radius, float value)
     {
-        int pixelRadius = (int)(radius * spriteRenderer.sprite.pixelsPerUnit);
+        int pixelRadius = (int)Math.Ceiling(radius * spriteRenderer.sprite.pixelsPerUnit);
         Vector2 texturePos = (Vector2)transform.InverseTransformPoint(pos) - _textureOrigin;
         Vector2 texturePixels = texturePos * spriteRenderer.sprite.pixelsPerUnit;
 
-        Vector2 minPos = new Vector2(texturePixels.x - pixelRadius, texturePixels.y - pixelRadius);
-        Vector2 maxPos = new Vector2(texturePixels.x + pixelRadius, texturePixels.y + pixelRadius);
+        Vector2 minPos = new Vector2(texturePixels.x - pixelRadius - 1, texturePixels.y - pixelRadius - 1);
+        Vector2 maxPos = new Vector2(texturePixels.x + pixelRadius + 1, texturePixels.y + pixelRadius + 1);
 
         for (int x = (int)minPos.x/quadSize;
                      x <= Math.Ceiling(maxPos.x/quadSize);

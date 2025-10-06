@@ -3,7 +3,6 @@ using UnityEngine;
 public class WeaponRay : MonoBehaviour
 {
     [SerializeField] private LineRenderer lineRenderer;
-    private const float MinimalRaySize = 0.001f;
     
     private Transform _origin;
     private Vector2 _direction;
@@ -52,29 +51,27 @@ public class WeaponRay : MonoBehaviour
         _lineEnd += _direction * distDelta;
 
         
-        var hit = Physics2D.Raycast(_lineStart, _direction, float.PositiveInfinity, _layerMask);
+        var hit = Physics2D.CircleCast(_lineStart, lineRenderer.endWidth / 2, _direction, (_lineEnd - _lineStart).magnitude, _layerMask);
         if (hit.collider != null)
         {
-            var originalRay = _lineEnd - _lineStart;
-            var limitRay = hit.point - _lineStart;
-            if (limitRay.magnitude < originalRay.magnitude)
-            {
-                distDelta = Mathf.Min(distDelta, limitRay.magnitude);
-                _lineEnd = hit.point;
-                var objectToDamage = hit.collider.gameObject.GetComponentInParent<AliveObject>();
-                if (objectToDamage != null)
-                    objectToDamage.Damage(_dps * Time.deltaTime);
+            var limitRay = hit.centroid - _lineStart;
+            distDelta = Mathf.Min(distDelta, limitRay.magnitude);
+            _lineEnd = hit.centroid;
 
-                var terrainToDamage = hit.collider.gameObject.GetComponentInParent<DestructableTerrain>();
-                if (terrainToDamage != null)
-                    terrainToDamage.Damage(hit.point, lineRenderer.endWidth/2, _dps * Time.deltaTime);
-            }
+            var objectToDamage = hit.collider.gameObject.GetComponentInParent<AliveObject>();
+            if (objectToDamage != null)
+                objectToDamage.Damage(_dps * Time.deltaTime);
+
+            var terrainToDamage = hit.collider.gameObject.GetComponentInParent<DestructableTerrain>();
+            if (terrainToDamage != null)
+                terrainToDamage.Damage(hit.centroid, lineRenderer.endWidth/2, _dps * Time.deltaTime);
+            
         }
         
         if (!_emitting)
         {
             _lineStart += _direction * distDelta;
-            if ((_lineEnd - _lineStart).magnitude < MinimalRaySize)
+            if ((_lineEnd - _lineStart).magnitude < lineRenderer.endWidth / 2)
             {
                 Destroy(gameObject);
             }

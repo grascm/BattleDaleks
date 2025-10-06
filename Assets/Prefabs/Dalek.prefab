@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2838851798076176755}
   - component: {fileID: 2333237492433454397}
-  - component: {fileID: 842415430150525206}
   m_Layer: 0
   m_Name: DalekBodyColored
   m_TagString: Untagged
@@ -88,65 +87,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!60 &842415430150525206
-PolygonCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 177912608686801958}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.93, y: 1.8}
-    newSize: {x: 2.79, y: 5.4}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: -0.20833334, y: -0.76}
-      - {x: -0.39166668, y: -0.63}
-      - {x: -0.39166668, y: -0.19333334}
-      - {x: -0.335, y: -0.02}
-      - {x: -0.21833333, y: 0.15333334}
-      - {x: -0.22166668, y: 0.34666666}
-      - {x: 0.015000001, y: 0.34666666}
-      - {x: 0.23833334, y: 0.17333333}
-      - {x: 0.36833334, y: -0.01}
-      - {x: 0.425, y: -0.2}
-      - {x: 0.42833334, y: -0.6333333}
-      - {x: 0.245, y: -0.7666667}
-  m_UseDelaunayMesh: 0
 --- !u!1 &3827998714409623583
 GameObject:
   m_ObjectHideFlags: 0
@@ -338,7 +278,6 @@ GameObject:
   - component: {fileID: 391235635831648518}
   - component: {fileID: 3507233804678824404}
   - component: {fileID: -1155295755962520313}
-  - component: {fileID: 8078060496265814824}
   m_Layer: 0
   m_Name: Dalek
   m_TagString: Player
@@ -441,48 +380,3 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   maxHealthPoints: 100
---- !u!66 &8078060496265814824
-CompositeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8966657413080192690}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_GeometryType: 0
-  m_GenerationType: 0
-  m_EdgeRadius: 0
-  m_ColliderPaths: []
-  m_CompositePaths:
-    m_Paths: []
-  m_VertexDistance: 0.0005
-  m_OffsetDistance: 0.00005
-  m_UseDelaunayMesh: 0
-  m_CompositeGameObject: {fileID: 8966657413080192690}
